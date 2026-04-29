@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "skm-vercel-relay",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/relay" }
+  ],
+  "trailingSlash": false
+}

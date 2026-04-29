@@ -1,0 +1,7 @@
+{
+  "name": "skm-vercel-relay",
+  "version": "1.0.0",
+  "description": "Edge proxy relay for Vercel forwarding HTTP traffic to TARGET_DOMAIN",
+  "private": true,
+  "license": "MIT"
+}
